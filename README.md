@@ -1,73 +1,113 @@
-![](https://pixel-profile-ui.vercel.app/api/github-stats?username=andi-mache&screen_effect=true&include_all_commits=true&pixelate_avatar=true&theme=road_trip&theme=road_trip&color=%23ffffffFF)
-----------
-
-
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Inter&size=48&center=true&vCenter=true&width=500&height=70&color=4493F8&duration=4000&lines=Hi+There!+👋;+I'm+Adrian+Mache!;" />
-</h1>
-
---------
-
-# 💫 About Me:
-👋 Hey there! I'm Adrian, a computer science student fueled by an insatiable love for all things tech! 🚀
-
----------
-
-### ✍️ Random Dev Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=github_dark) 
-
-----------
-
-## 🌐 Socials:
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/adrian-mache) 
-  
-<img src="https://tryhackme-badges.s3.amazonaws.com/0xK405.png" alt="Your Image Badge" />
-
------------
-
-# 💻 Tech Stack:
- ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Nim](https://img.shields.io/badge/nim-%23FFE953.svg?style=for-the-badge&logo=nim&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PythonAnywhere](https://img.shields.io/badge/pythonanywhere-%232F9FD7.svg?style=for-the-badge&logo=pythonanywhere&logoColor=151515) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Objective-C](https://img.shields.io/badge/OBJECTIVE--C-%233A95E3.svg?style=for-the-badge&logo=apple&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-
-----------
-
-# 📊 GitHub Stats:
-
-![](https://github-readme-stats.vercel.app/api?username=andi-mache&theme=github_dark&include_all_commits=true&count_private=true)
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=andi-mache&theme=github_dark)<br/>
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=andi-mache&theme=github_dark&include_all_commits=true&count_private=true&layout=donut-vertical)
-
-----------
-
-## 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=andi-mache&theme=onestar&margin-w=14)
-
-----------
-
-## wakastats
-
-[![Andis's WakaTime stats](https://github-readme-stats.vercel.app/api/wakatime?username=andi&theme=github_dark)](https://github.com/anuraghazra/github-readme-stats)
-
-----------
-
-## learning 
-
-[![roadmap.sh](https://roadmap.sh/card/tall/677139e570129741a8eb0479?variant=dark&roadmaps=linux%2Ccomputer-science%2Cbackend)](https://roadmap.sh)
-
-----------
-
-### 🔝 Top Contributed Repo
-
-![](https://github-contributor-stats.vercel.app/api?username=andi-mache&limit=6&theme=github_dark&combine_all_yearly_contributions=true)
-
-----------
-
-<div align="center"> 
-  <p>Visitor count</p>
-  <img src="https://profile-counter.glitch.me/andi-mache/count.svg" alt="Visitor's Count" />
+<div align="center">
+  <img src="./github-header-image.png" alt="Hey! I am Andi — Fullstack Developer | Cyber Security Enthusiast" width="100%" />
 </div>
 
+<br/>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2600&pause=900&color=A855F7&center=true&vCenter=true&width=760&lines=Fullstack+Developer+%F0%9F%92%BB;Cyber+Security+Enthusiast+%F0%9F%94%90;Always+building.+Always+learning.+%F0%9F%9A%80" alt="Typing SVG" />
+</div>
+
+<br/>
+
+<p align="center">
+  <a href="https://linkedin.com/in/adrian-mache">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/andi-mache">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://tryhackme.com/p/0xK405">
+    <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=red" alt="TryHackMe"/>
+  </a>
+</p>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=2&section=header&color=gradient&customColorList=12" width="100%" />
+</div>
+
+## <picture><source srcset="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.webp" type="image/webp"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" alt="👋" width="28"/></picture> About Me
+
+```text
+$ whoami
+Adrian Mache
+
+$ cat interests.txt
+Fullstack development
+Cyber security
+Low-level systems
+Linux, cloud & infrastructure
+
+$ status
+Building things, breaking assumptions, and learning every day.
+```
+
+## <picture><source srcset="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.webp" type="image/webp"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" alt="🚀" width="28"/></picture> Live Dashboard
+
+<div align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=andi-mache&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=22D3EE&text_color=C9D1D9" alt="GitHub stats"/>
+  <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=andi-mache&theme=tokyonight&hide_border=true&background=0D1117&ring=A855F7&fire=22D3EE&currStreakLabel=A855F7" alt="GitHub streak"/>
+</div>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=andi-mache&repo=st7735-display-template&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=22D3EE&text_color=C9D1D9" alt="ST7735 display template"/>
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=andi-mache&repo=wifi-web-fetch&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=22D3EE&text_color=C9D1D9" alt="Wi-Fi web fetch"/>
+</div>
+
+## <picture><source srcset="https://fonts.gstatic.com/s/e/notoemoji/latest/1f6e0_fe0f/512.webp" type="image/webp"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f6e0_fe0f/512.gif" alt="🛠️" width="28"/></picture> Tech Arsenal
+
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=cpp,c,go,rust,python,php,nim,objectivec&theme=dark" alt="Languages"/>
+  </a>
+  <br/><br/>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,wordpress&theme=dark" alt="Web"/>
+  </a>
+  <br/><br/>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=mysql,postgresql,sqlite,redis,docker,nginx,apache,linux,git,github,vercel,netlify&theme=dark" alt="Infrastructure"/>
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=andi-mache&layout=compact&langs_count=10&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=C9D1D9" alt="Top languages"/>
+</div>
+
+## <picture><source srcset="https://fonts.gstatic.com/s/e/notoemoji/latest/1f9e9/512.webp" type="image/webp"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f9e9/512.gif" alt="🧩" width="28"/></picture> Learning & Discovery
+
+<div align="center">
+  <a href="https://roadmap.sh">
+    <img src="https://roadmap.sh/card/tall/677139e570129741a8eb0479?variant=dark&roadmaps=linux%2Ccomputer-science%2Cbackend" alt="Learning roadmap"/>
+  </a>
+</div>
+
+<div align="center">
+  <a href="https://github.com/anuraghazra/github-readme-stats">
+    <img src="https://github-readme-stats.vercel.app/api/wakatime?username=andi&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=C9D1D9" alt="WakaTime stats"/>
+  </a>
+</div>
+
+## <picture><source srcset="https://fonts.gstatic.com/s/e/notoemoji/latest/1f5e3_fe0f/512.webp" type="image/webp"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f5e3_fe0f/512.gif" alt="🗣️" width="28"/></picture> Random Dev Quote
+
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random developer quote"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://tryhackme-badges.s3.amazonaws.com/0xK405.png" alt="TryHackMe badge"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=gradient&customColorList=12" width="100%" />
+</div>
+
+<p align="center">
+  <img src="https://profile-counter.glitch.me/andi-mache/count.svg" alt="Visitor count"/>
+</p>
