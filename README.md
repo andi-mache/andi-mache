@@ -45,13 +45,13 @@ Building things, breaking assumptions, and learning every day.
 ## <picture><source srcset="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.webp" type="image/webp"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" alt="🚀" width="28"/></picture> Live Dashboard
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=andi-mache&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=22D3EE&text_color=C9D1D9" alt="GitHub stats"/>
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=andi-mache&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=22D3EE&text_color=C9D1D9" alt="GitHub stats"/>
   <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=andi-mache&theme=tokyonight&hide_border=true&background=0D1117&ring=A855F7&fire=22D3EE&currStreakLabel=A855F7" alt="GitHub streak"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=andi-mache&repo=st7735-display-template&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=22D3EE&text_color=C9D1D9" alt="ST7735 display template"/>
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=andi-mache&repo=wifi-web-fetch&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=22D3EE&text_color=C9D1D9" alt="Wi-Fi web fetch"/>
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=andi-mache&repo=st7735-display-template&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=22D3EE&text_color=C9D1D9" alt="ST7735 display template"/>
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=andi-mache&repo=wifi-web-fetch&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=22D3EE&text_color=C9D1D9" alt="Wi-Fi web fetch"/>
 </div>
 
 ## <picture><source srcset="https://fonts.gstatic.com/s/e/notoemoji/latest/1f6e0_fe0f/512.webp" type="image/webp"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f6e0_fe0f/512.gif" alt="🛠️" width="28"/></picture> Tech Arsenal
@@ -73,7 +73,7 @@ Building things, breaking assumptions, and learning every day.
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=andi-mache&layout=compact&langs_count=10&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=C9D1D9" alt="Top languages"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=andi-mache&layout=compact&langs_count=10&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=C9D1D9" alt="Top languages"/>
 </div>
 
 ## <picture><source srcset="https://fonts.gstatic.com/s/e/notoemoji/latest/1f9e9/512.webp" type="image/webp"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f9e9/512.gif" alt="🧩" width="28"/></picture> Learning & Discovery
@@ -85,8 +85,8 @@ Building things, breaking assumptions, and learning every day.
 </div>
 
 <div align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api/wakatime?username=andi&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=C9D1D9" alt="WakaTime stats"/>
+  <a href="https://github.com/stats-organization/github-stats-extended">
+    <img src="https://github-stats-extended.vercel.app/api/wakatime?username=andi&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=C9D1D9" alt="WakaTime stats"/>
   </a>
 </div>
 
