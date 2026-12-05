@@ -20,8 +20,7 @@
   <a href="https://tryhackme.com/p/0xK405">
     <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=red" alt="TryHackMe"/>
   </a>
-  <img src="https://img.shields.io/badge/identity-non--binary-FACC15?style=for-the-badge&labelColor=7E22CE" alt="NB"/>
-</p>
+  
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=2&section=header&color=gradient&customColorList=12" width="100%" />
