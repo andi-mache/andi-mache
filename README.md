@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="./github-header-image.png" alt="Hey! I am Andi — Fullstack Developer | Cyber Security Enthusiast" width="100%" />
+  <img src="./github-header-image%20(1).png" alt="Hey! I am Andi — Fullstack Developer | Cyber Security Enthusiast" width="100%" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2600&pause=900&color=A855F7&center=true&vCenter=true&width=760&lines=Fullstack+Developer+%F0%9F%92%BB;Cyber+Security+Enthusiast+%F0%9F%94%90;Always+building.+Always+learning.+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2600&pause=900&color=FACC15&center=true&vCenter=true&width=760&lines=Fullstack+Developer+%F0%9F%92%BB;Cyber+Security+Enthusiast+%F0%9F%94%90;Always+building.+Always+learning.+%F0%9F%9A%80" alt="Typing SVG" />
 </div>
 
 <br/>
@@ -20,6 +20,7 @@
   <a href="https://tryhackme.com/p/0xK405">
     <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=red" alt="TryHackMe"/>
   </a>
+  <img src="https://img.shields.io/badge/identity-non--binary-FACC15?style=for-the-badge&labelColor=7E22CE" alt="Non-binary"/>
 </p>
 
 <div align="center">
@@ -40,13 +41,16 @@ Linux, cloud & infrastructure
 
 $ status
 Building things, breaking assumptions, and learning every day.
+
+$ cat identity.txt
+non-binary | curious | always evolving
 ```
 
 ## <picture><source srcset="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.webp" type="image/webp"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" alt="🚀" width="28"/></picture> Live Dashboard
 
 <div align="center">
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=andi-mache&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=22D3EE&text_color=C9D1D9" alt="GitHub stats"/>
-  <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=andi-mache&theme=tokyonight&hide_border=true&background=0D1117&ring=A855F7&fire=22D3EE&currStreakLabel=A855F7" alt="GitHub streak"/>
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=andi-mache&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=FACC15&text_color=C9D1D9" alt="GitHub stats"/>
+  <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=andi-mache&theme=tokyonight&hide_border=true&background=0D1117&ring=A855F7&fire=FACC15&currStreakLabel=A855F7" alt="GitHub streak"/>
 </div>
 
 <div align="center">
