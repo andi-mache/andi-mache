@@ -20,7 +20,7 @@
   <a href="https://tryhackme.com/p/0xK405">
     <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=red" alt="TryHackMe"/>
   </a>
-  <img src="https://img.shields.io/badge/identity-non--binary-FACC15?style=for-the-badge&labelColor=7E22CE" alt="Non-binary"/>
+  <img src="https://img.shields.io/badge/identity-non--binary-FACC15?style=for-the-badge&labelColor=7E22CE" alt="NB"/>
 </p>
 
 <div align="center">
@@ -42,8 +42,6 @@ Linux, cloud & infrastructure
 $ status
 Building things, breaking assumptions, and learning every day.
 
-$ cat identity.txt
-non-binary | curious | always evolving
 ```
 
 ## <picture><source srcset="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.webp" type="image/webp"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" alt="🚀" width="28"/></picture> Live Dashboard
